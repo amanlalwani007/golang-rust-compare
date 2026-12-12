@@ -1,0 +1,18 @@
+# Rust build output
+target/
+*.rs.bk
+
+# Go build output
+*.exe
+*.test
+*.out
+bin/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local run artifacts
+*.prof
